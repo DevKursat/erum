@@ -10,6 +10,7 @@
     --accent-blue: #2670ff;
     --accent-green: #25d366; /* WhatsApp color */
     --accent-cyan: #2aabee; /* Telegram color */
+    --accent-orange: #ff9500; /* MesajFlow color */
 }
 
 * {
@@ -192,11 +193,13 @@ body {
 .glow-blue { color: var(--accent-blue); box-shadow: 0 0 20px rgba(38, 112, 255, 0.2); }
 .glow-green { color: var(--accent-green); box-shadow: 0 0 20px rgba(37, 211, 102, 0.2); }
 .glow-cyan { color: var(--accent-cyan); box-shadow: 0 0 20px rgba(42, 171, 238, 0.2); }
+.glow-orange { color: var(--accent-orange); box-shadow: 0 0 20px rgba(255, 149, 0, 0.2); }
 
 .card:hover .glow-purple { background: rgba(176, 38, 255, 0.1); box-shadow: 0 0 30px rgba(176, 38, 255, 0.4); }
 .card:hover .glow-blue { background: rgba(38, 112, 255, 0.1); box-shadow: 0 0 30px rgba(38, 112, 255, 0.4); }
 .card:hover .glow-green { background: rgba(37, 211, 102, 0.1); box-shadow: 0 0 30px rgba(37, 211, 102, 0.4); }
 .card:hover .glow-cyan { background: rgba(42, 171, 238, 0.1); box-shadow: 0 0 30px rgba(42, 171, 238, 0.4); }
+.card:hover .glow-orange { background: rgba(255, 149, 0, 0.1); box-shadow: 0 0 30px rgba(255, 149, 0, 0.4); }
 
 /* Card Glow Gradient Interaction */
 .card-glow {
@@ -236,6 +239,7 @@ body {
 .delay-3 { animation-delay: 0.3s; }
 .delay-4 { animation-delay: 0.4s; }
 .delay-5 { animation-delay: 0.5s; }
+.delay-6 { animation-delay: 0.6s; }
 
 @keyframes fadeInDown {
     to {
